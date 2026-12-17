@@ -42,7 +42,7 @@ student-management-app/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/ironskillet23/Student_Management_App.git
+git clone https://github.com/ironskillet23/student-management-app
 cd Student_Management_App
 ```
 
